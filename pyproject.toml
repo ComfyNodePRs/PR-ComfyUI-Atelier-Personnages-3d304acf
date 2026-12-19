@@ -1,0 +1,16 @@
+[project]
+name = "atelier-personnages"
+version = "0.4.1"
+description = "Six nœuds en français pour créer des fiches et des prompts de personnages en 22 styles, du portrait à la planche d’expressions."
+dependencies = []
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/fdupas67/ComfyUI-Atelier-Personnages"
+Documentation = "https://github.com/fdupas67/ComfyUI-Atelier-Personnages/blob/main/docs/UTILISATION.md"
+
+[tool.comfy]
+DisplayName = "Atelier Personnages"
+PublisherId = "fdupas67"
+Icon = "https://raw.githubusercontent.com/fdupas67/ComfyUI-Atelier-Personnages/main/assets/icon.png"
+Banner = "https://raw.githubusercontent.com/fdupas67/ComfyUI-Atelier-Personnages/main/assets/banner.jpg"
