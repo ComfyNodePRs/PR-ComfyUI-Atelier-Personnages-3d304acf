@@ -1,6 +1,6 @@
 [project]
 name = "atelier-personnages"
-version = "0.4.1"
+version = "0.4.2"
 description = "Six nœuds en français pour créer des fiches et des prompts de personnages en 22 styles, du portrait à la planche d’expressions."
 dependencies = []
 license = { file = "LICENSE" }

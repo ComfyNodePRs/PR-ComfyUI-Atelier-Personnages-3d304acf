@@ -1,0 +1,10 @@
+# L’archive GitHub contient le guide interactif et ses illustrations.
+galerie/
+assets/
+docs/
+tests/
+Guide.html
+README.md
+.gitattributes
+.gitignore
+.comfyignore

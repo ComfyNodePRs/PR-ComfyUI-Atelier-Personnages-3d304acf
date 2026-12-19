@@ -4,7 +4,13 @@
 
 Créez la fiche d’un personnage en français et préparez son prompt en anglais. Gardez son visage, essayez une autre tenue ou tirez au hasard les détails qui vous manquent. **Le premier essai fonctionne sans modèle, sans compte et sans crédit.**
 
-[Télécharger la version 0.4.1](https://github.com/fdupas67/ComfyUI-Atelier-Personnages/releases/download/v0.4.1/Atelier_Personnages_v0.4.1.zip) · [Exemples](#exemples) · [Guide des six nœuds](docs/UTILISATION.md) · [Modèles et API](docs/MODELES.md) · [Tous les workflows](workflows/)
+[Télécharger la version complète 0.4.2](https://github.com/fdupas67/ComfyUI-Atelier-Personnages/releases/download/v0.4.2/Atelier_Personnages_v0.4.2.zip) · [Exemples](#exemples) · [Guide des six nœuds](docs/UTILISATION.md) · [Modèles et API](docs/MODELES.md) · [Tous les workflows](workflows/)
+
+## Installation avec ComfyUI Manager
+
+Recherchez **Atelier Personnages** par **fdupas67** dans le gestionnaire. Si la version est disponible, cliquez sur **Install**, redémarrez ComfyUI puis actualisez l’interface. [Voir la fiche sur le registre](https://registry.comfy.org/nodes/atelier-personnages).
+
+Le pack du Manager contient les six nœuds, les 18 workflows et un [guide de démarrage](DEMARRER.md). Pour profiter du guide interactif et de la galerie, décompressez l’archive complète dans un dossier de votre choix, hors de `custom_nodes`. Une seule installation de l’extension suffit.
 
 ## Installation depuis GitHub
 
